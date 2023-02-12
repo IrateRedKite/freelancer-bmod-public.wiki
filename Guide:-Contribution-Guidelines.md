@@ -20,7 +20,7 @@ A bug is a _demonstrable problem_ that is caused by the code in the repository. 
 
 Guidelines for bug reports:
 
-1. **Use the GitHab issue search** &mdash; check if the issue has already been reported.
+1. **Use the GitHub issue search** &mdash; check if the issue has already been reported.
 
 2. **Check if the issue has been fixed** &mdash; try to reproduce it using the latest `main` or development branch in the repository.
 
