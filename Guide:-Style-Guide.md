@@ -9,9 +9,8 @@ In order to keep things consistent when adding or modifying content, please take
 
 ## Strings
 
-- Strings should be added into their respective dlls (escalation-challenge.dll, escalation-beagle.dll) depending on the branch you're committing to.
 - Please check the string imports file before confirming and make sure you're not creating a conflict or overwriting and existing string.
-- The ranges for escalation-beagle.dll are as follows:
+- The ranges for escalation-strings.dll are as follows:
 
 | **Usage**                      | **Starting ID** | **Ending ID** | **Block Size** | **Notes**                                                                       |
 |----------------------------|-------------|-----------|------------|-----------------------------------------------------------------------------|
