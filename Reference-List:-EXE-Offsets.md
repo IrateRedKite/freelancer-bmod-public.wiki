@@ -27,7 +27,7 @@ A list of tracked changes made to Freelancer.exe, content.dll and and common.dll
 | 038590  | 83EC345356 | B001C20400 |                       | CEGun::CanSeeTargetObject fix for NPCs |
 | 08A185  |          |          | f0.349065989255905151 | Radians value of NPC muzzle cone angle |
 | 08AE95  |          |          | f0.349065989255905151 | Radians value of NPC muzzle cone angle |
-| 0D670F  | C644243001 | E947FFFFFF | Makes suns honour the visit flag (For Houston Glow) |
+| 0D670F  | C644243001 | E947FFFFFF |  | Makes suns honour the visit flag (For Houston Glow)
 
 # Content.dll
 
